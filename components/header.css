@@ -1,0 +1,35 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 60px;
+
+    background: white;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+.storeName {
+    color: #2563eb;
+    font-size: 2rem;
+}
+
+.navLinks ul {
+    display: flex;
+    gap: 35px;
+}
+
+.navLinks li {
+    cursor: pointer;
+    border: 2px solid #2563eb;
+    padding: 8px;
+    border-radius: 5px;
+    list-style: none;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.navLinks li:hover {
+    color: #2563eb;
+}
