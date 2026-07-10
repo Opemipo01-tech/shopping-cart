@@ -11,7 +11,7 @@ function decrementQuantity(){
     setQuantity(prev => prev > 0 ? prev - 1 : prev);
 }
 function handleInputChange(e) {
-    setQuantity(e.target.value)
+    setQuantity(parseInt(e.target.value))
 }
 
 return(
