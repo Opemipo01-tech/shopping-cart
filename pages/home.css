@@ -1,5 +1,5 @@
 .hero {
-    min-height: calc(90vh - 150px);
+    min-height: calc(92.7vh - 150px);
 
     display: flex;
     justify-content: center;
@@ -22,8 +22,12 @@
     line-height: 1.8;
 }
 
-.hero button {
-    margin-top: 30px;
+
+.linkBtn{
+ text-decoration: none;
+ color: white;
+
+     margin-top: 30px;
     padding: 12px 30px;
 
     border: none;
@@ -38,6 +42,6 @@
     transition: .25s;
 }
 
-.hero button:hover {
+.linkBtn:hover {
     background: #1d4ed8;
 }

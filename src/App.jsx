@@ -1,10 +1,10 @@
-// import Home from "../pages/home"
-import Shop from "../pages/shop"
+import { Outlet } from "react-router"
 
 function App() {
   return(
     <>
-   <Shop/>
+   <Outlet/>
+
     </>
   )
 }

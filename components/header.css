@@ -24,9 +24,11 @@ header {
     gap: 35px;
 }
 
-.navLinks li {
+.listLinks {
+    text-decoration: none;
     cursor: pointer;
     border: 2px solid #2563eb;
+    color: #2563eb;
     padding: 8px;
     border-radius: 5px;
     list-style: none;
@@ -34,6 +36,12 @@ header {
     transition: .2s;
 }
 
-.navLinks li:hover {
-    color: #2563eb;
+.listLinks:hover {
+    color: #233f79;
+}
+.listLinks.active {
+    background-color: #2563eb;
+    font-weight: bold;
+    color: white;
+    border: 2px solid rgb(197, 190, 190);
 }

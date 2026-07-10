@@ -1,3 +1,4 @@
+import { Link } from "react-router"
 import Header from "../components/header"
 import Footer from "../components/footer"
 import "./home.css"
@@ -18,7 +19,7 @@ function Home (){
                             and your cart is fake too.
                         </p>
 
-                        <button>Start Shopping</button>
+                         <Link to= "/shop" className="linkBtn"> Start Shopping</Link>
                     </div>
                 </section>
             </main>
