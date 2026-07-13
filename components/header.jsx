@@ -1,7 +1,7 @@
 import { NavLink } from "react-router";
 import "./header.css"
 
-function Header(){
+function Header({cartCount}){
 
     return(
   <>
@@ -13,7 +13,7 @@ function Header(){
         <ul>
             <NavLink to="/" className={({ isActive }) =>isActive ? "listLinks active" : "listLinks"}> Home </NavLink>
             <NavLink to="/shop" className={({ isActive }) =>isActive ? "listLinks active" : "listLinks"}> Shop </NavLink>
-            <NavLink to="/cart" className={({ isActive }) =>isActive ? "listLinks active" : "listLinks"}> Cart </NavLink>
+            <NavLink to="/cart" className={({ isActive }) =>isActive ? "listLinks active" : "listLinks"}> Cart({cartCount}) </NavLink>
         </ul>
     </nav>
   </header>

@@ -65,10 +65,15 @@ function decreaseQuantity(product) {
     setCart(prevCart => prevCart.filter(item => item.product.id !== product.id));
   };
 
+  const cartCount = cart.reduce(
+  (total, item) => total + item.quantity,
+  0
+);
+
   return(
     <>
-    <Header/>
-   <Outlet context={{cart,addToCart,handleRemoveFromCart,increaseQuantity,decreaseQuantity}}/>
+    <Header cartCount={cartCount}/>
+   <Outlet context={{cart,addToCart,handleRemoveFromCart,increaseQuantity,decreaseQuantity,cartCount}}/>
    <Footer/>
     </>
   )
