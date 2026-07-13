@@ -1,10 +1,11 @@
 import { useEffect,useState } from "react"
+import { useOutletContext } from "react-router";
 import ProductCard from "../components/productCard";
-import Header from "../components/header"
-import Footer from "../components/footer"
 import "./shop.css"
 
 function Shop (){
+    const { addToCart } = useOutletContext();
+
     const [products, setProducts] = useState([]);
     const [loading,setLoading] = useState(true);
 
@@ -27,13 +28,11 @@ function Shop (){
 
     return(
      <>
-     <Header/>
     <div className='product-grid'>
             {products.map(product => (
-                <ProductCard key={product.id} product={product} />
+                <ProductCard key={product.id} product={product} addToCart={addToCart}/>
             ))}
             </div>
-     <Footer/>
      </>
     )
 }

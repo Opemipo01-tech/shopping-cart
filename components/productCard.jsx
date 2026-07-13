@@ -1,7 +1,7 @@
 import { useState } from "react"
 import "./productCard.css"
 
-function ProductCard({product}){
+function ProductCard({product,addToCart}){
 const [quantity,setQuantity] = useState(1);
 
 function incrementQuantity(){
@@ -31,7 +31,7 @@ return(
         <input type="number" min="1" value={quantity} onChange={handleInputChange } />
         <button className="quantity-btn" onClick={incrementQuantity}>+</button>
       </div>
-      <button className="add-to-cart-btn" >Add to Cart</button>
+      <button className="add-to-cart-btn" onClick={() => addToCart(product,quantity)}>Add to Cart</button>
     </div>
 )
 }
