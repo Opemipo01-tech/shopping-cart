@@ -1,16 +1,50 @@
-# React + Vite
+# FakeMart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FakeMart is a React shopping cart application built as part of my frontend development journey. It fetches products from the Fake Store API and allows users to browse products, add them to a cart, adjust quantities, remove items, and view the total order cost.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse products fetched from the Fake Store API
+- Responsive product cards displaying:
+  - Product image
+  - Product title
+  - Product price
+- Add products to cart
+- Increase and decrease item quantity
+- Remove items from cart
+- Automatically update cart total
+- Live cart badge showing the total number of items
+- Client-side routing with React Router
 
-## React Compiler
+## Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- React Router
+- JavaScript (ES6+)
+- CSS
+- Fake Store API
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+
+## API
+
+Products are fetched from:
+
+https://fakestoreapi.com/products
+
+## What I Learned
+
+This project helped me gain practical experience with:
+
+- React components
+- Props
+- State management with `useState`
+- Side effects with `useEffect`
+- Lifting state up
+- Passing functions as props
+- React Router
+- Conditional rendering
+- Updating arrays in React state
+- Fetching data from an API
+- Building a complete shopping cart workflow
